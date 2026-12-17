@@ -59,5 +59,5 @@ To bump reveal.js, edit `nix/versions.nix` (instructions inline).
 
 ## TODO
 
-- Generate the slide 7 QR code (slides + cheat sheet) with `nix run path:.#qr -- <URL>` once the permanent URL is known. Slide 24 already links to the xtcp2 repo (`img/qr-repo.svg`).
+- Generate the slide 8 QR code (slides + cheat sheet) with `nix run path:.#qr -- <URL>` once the permanent URL is known. Slide 25 already links to the xtcp2 repo (`img/qr-repo.svg`).
 - Optional: record a terminal demo of the quick start as a live-demo fallback.

@@ -29,12 +29,47 @@
   </aside>
 </section>
 
+<!-- 1b: opening joke -->
+<section>
+  <div class="kicker">How we all learned networking</div>
+  <div class="cols syllabus-cols">
+    <div class="card syllabus">
+      <h3>CS 101 — Syllabus</h3>
+      <table>
+        <tr><td>Weeks 1–3</td><td>Data structures</td><td class="num">9 lectures</td></tr>
+        <tr><td>Weeks 4–6</td><td>Algorithms &amp; complexity</td><td class="num">9 lectures</td></tr>
+        <tr><td>Weeks 7–8</td><td>Operating systems</td><td class="num">6 lectures</td></tr>
+        <tr><td>Weeks 9–10</td><td>Compilers</td><td class="num">6 lectures</td></tr>
+        <tr><td>Week 11</td><td>Databases</td><td class="num">3 lectures</td></tr>
+        <tr class="fragment net-row"><td>Week 12</td><td>Networking</td><td class="num">1 slide</td></tr>
+      </table>
+    </div>
+    <div class="fragment ohp">
+      <div class="ohp-title">Networking</div>
+      <pre><code class="nohighlight">int s = socket(AF_INET, SOCK_STREAM, 0);
+connect(s, (struct sockaddr *)&amp;addr, sizeof addr);
+write(s, buf, len);
+
+/* reliable, ordered, congestion-controlled.
+   you're welcome. */</code></pre>
+      <div class="ohp-foot">Any questions? &nbsp;No? &nbsp;Great — see you at the exam.</div>
+    </div>
+  </div>
+  <p class="fragment punchline">That's the magic of TCP: <strong>it just works</strong> — so almost nobody looks inside.</p>
+  <aside class="notes">
+    ~45 s, the opening joke. Walk through the syllabus: weeks of data structures, algorithms, operating systems, compilers…
+    [click] …and then networking. [click] One slide: open a socket, connect, write. Done. Reliable, ordered, fair, and
+    nobody ever mentions it again. [click] That's honestly TCP's greatest achievement: it hides so much that most of us never
+    have to think about it. Until the day it's slow and nobody can say why. That's today's question.
+  </aside>
+</section>
+
 <!-- 2 -->
 <section>
   <div class="kicker">The question for today</div>
   <p class="big-question">What is limiting this TCP connection <em>right now</em>?</p>
   <p class="muted small" style="margin-top:1.5em">
-    TCP runs billions of connections and mostly just works — so well that we've stopped thinking about how.
+    It just works, until the day it's slow and nobody can say why.
   </p>
   <aside class="notes">
     ~30 s. Underneath every TCP connection is a continuously adapting control system: it measures latency,

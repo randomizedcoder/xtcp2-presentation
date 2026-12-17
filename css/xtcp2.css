@@ -155,3 +155,21 @@ body { background: var(--bg); }
 .reveal ul, .reveal ol { display: inline-block; text-align: left; }
 .reveal .cols ul, .reveal .card ul { display: block; }
 .reveal img.qr-img { width: 230px; height: 230px; margin: 0; image-rendering: pixelated; border-radius: 8px; }
+
+/* Opening joke: syllabus vs. the single networking slide */
+.reveal .syllabus-cols { grid-template-columns: 1.05fr 1fr; align-items: center; }
+.reveal .syllabus table { font-size: 0.62em; margin: 0; width: 100%; }
+.reveal .syllabus td:first-child { color: var(--muted); white-space: nowrap; }
+.reveal .syllabus .net-row td { color: var(--accent-2); font-weight: 700; border-bottom: none; }
+.reveal .ohp {
+  background: #fbfaf5; color: #1a1a1a;
+  border-radius: 6px; padding: 0.7em 0.9em;
+  transform: rotate(-1.5deg);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.55);
+  text-align: left;
+}
+.reveal .ohp .ohp-title { font-weight: 700; font-size: 1.1em; border-bottom: 3px solid #1a1a1a; margin-bottom: 0.3em; }
+.reveal .ohp pre { margin: 0.3em 0; font-size: 0.56em; }
+.reveal .ohp pre code { background: transparent; color: #1a1a1a; border: none; padding: 0.3em 0; max-height: none; }
+.reveal .ohp .ohp-foot { font-size: 0.5em; color: #555; font-style: italic; }
+.reveal .punchline { font-size: 0.95em; margin-top: 1.1em; }
