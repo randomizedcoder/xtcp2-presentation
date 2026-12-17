@@ -103,7 +103,7 @@ in
       fi
       out="''${2:-img/qr.svg}"
       mkdir -p "$(dirname "$out")"
-      qrencode -t SVG -m 1 --foreground=e6e9ee --background=0f1419 -o "$out" "$1"
+      qrencode -t SVG -m 2 --foreground=0f1419 --background=ffffff -o "$out" "$1"
       echo "wrote $out"
     '';
   };

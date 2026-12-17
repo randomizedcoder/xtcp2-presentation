@@ -154,3 +154,4 @@ body { background: var(--bg); }
 /* Lists stay left-aligned even on centred slides */
 .reveal ul, .reveal ol { display: inline-block; text-align: left; }
 .reveal .cols ul, .reveal .card ul { display: block; }
+.reveal img.qr-img { width: 230px; height: 230px; margin: 0; image-rendering: pixelated; border-radius: 8px; }

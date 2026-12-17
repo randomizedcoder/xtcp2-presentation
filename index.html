@@ -704,12 +704,12 @@ sudo sh -c 'umask 077; head -c 32 /dev/urandom | base64 > /etc/xtcp2/token'
 sudo LISTENER_RAW_TOKEN_FILE=/etc/xtcp2/token ./result/bin/xtcp2 \
      -dest stdout -marshal tsv
   </code></pre>
-  <div class="cols" style="grid-template-columns: 1fr 240px">
+  <div class="cols" style="grid-template-columns: 1fr 260px; align-items: center">
     <div class="small left">
       <p><strong>Next:</strong> stream live records with <code>xtcp2client</code>; point <code>-dest</code> at Kafka; import the Grafana dashboards.</p>
       <p class="muted" style="font-size:0.85em">Future direction: an opt-in, human-reviewed controller that turns evidence into TCP route treatments — from observation to action.</p>
     </div>
-    <div class="center"><div class="qr">QR → repo</div></div>
+    <div class="center"><img class="qr-img" src="img/qr-repo.svg" alt="QR code: github.com/randomizedcoder/xtcp2"><p class="tiny muted">scan → repo</p></div>
   </div>
   <aside class="notes">
     ~1 min. Needs CAP_NET_ADMIN + CAP_SYS_ADMIN; sudo is fine for a trial. The token is required because the default
