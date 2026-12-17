@@ -1,0 +1,175 @@
+/* xtcp2 deck theme — high-contrast, projector-friendly. Loaded after reveal.css. */
+
+/* Fonts are bundled by nix/assets.nix, so every machine renders the same. */
+@font-face { font-family: "Inter"; src: url("../fonts/InterVariable.ttf") format("truetype"); font-weight: 100 900; }
+@font-face { font-family: "JetBrains Mono"; src: url("../fonts/JetBrainsMono-Regular.otf") format("opentype"); font-weight: 400; }
+@font-face { font-family: "JetBrains Mono"; src: url("../fonts/JetBrainsMono-Bold.otf") format("opentype"); font-weight: 700; }
+:root {
+  --bg: #0f1419;
+  --bg-alt: #1a2129;
+  --fg: #e6e9ee;
+  --muted: #9aa5b1;
+  --accent: #4fc3f7;     /* TCP / data */
+  --accent-2: #ffb74d;   /* emphasis / warnings */
+  --accent-3: #81c784;   /* healthy / good */
+  --danger: #ef5350;
+  --border: #2c3742;
+  --code-bg: #0a0e12;
+  --font: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+}
+
+.reveal-viewport { background: var(--bg); }
+body { background: var(--bg); }
+
+.reveal {
+  font-family: var(--font);
+  font-size: 34px;
+  color: var(--fg);
+  line-height: 1.35;
+}
+
+.reveal h1, .reveal h2, .reveal h3 {
+  font-family: var(--font);
+  color: var(--fg);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-transform: none;
+  margin-bottom: 0.5em;
+}
+.reveal h1 { font-size: 2.1em; }
+.reveal h2 { font-size: 1.45em; }
+.reveal h3 { font-size: 1.05em; color: var(--accent); }
+
+.reveal a { color: var(--accent); }
+.reveal strong { color: var(--accent-2); }
+.reveal em { color: var(--accent); font-style: normal; }
+
+.reveal ul, .reveal ol { display: block; margin-left: 1em; }
+.reveal li { margin: 0.25em 0; }
+.reveal li::marker { color: var(--accent); }
+
+.reveal code {
+  font-family: var(--mono);
+  font-size: 0.85em;
+  color: var(--accent-2);
+}
+.reveal pre {
+  width: 100%;
+  box-shadow: none;
+  font-size: 0.52em;
+  margin: 0.4em 0;
+}
+.reveal pre code {
+  background: var(--code-bg);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.8em 1em;
+  max-height: 600px;
+  line-height: 1.4;
+}
+
+.reveal table {
+  font-size: 0.62em;
+  border-collapse: collapse;
+  margin: 0.4em auto;
+}
+.reveal table th, .reveal table td {
+  border: none;
+  border-bottom: 1px solid var(--border);
+  padding: 0.35em 0.7em;
+  text-align: left;
+}
+.reveal table th { color: var(--accent); font-weight: 600; }
+.reveal table td.num, .reveal table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Layout helpers */
+.reveal .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2em; align-items: start; text-align: left; }
+.reveal .cols-60 { grid-template-columns: 3fr 2fr; }
+.reveal .left { text-align: left; }
+.reveal .small { font-size: 0.7em; }
+.reveal .tiny { font-size: 0.55em; }
+.reveal .muted { color: var(--muted); }
+.reveal .center { text-align: center; }
+
+.reveal .card {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.6em 0.8em;
+  text-align: left;
+}
+.reveal .card h3 { margin: 0 0 0.3em; font-size: 0.9em; }
+.reveal .card p, .reveal .card ul { font-size: 0.7em; margin: 0; }
+
+.reveal .callout {
+  border-left: 6px solid var(--accent-2);
+  background: var(--bg-alt);
+  padding: 0.5em 0.9em;
+  text-align: left;
+  font-size: 0.8em;
+  margin-top: 0.6em;
+}
+.reveal .caveat { border-left-color: var(--danger); }
+
+.reveal .big-question {
+  font-size: 1.9em;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.reveal .kicker {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.55em;
+  color: var(--accent);
+  margin-bottom: 0.4em;
+}
+.reveal .section-title h2 { font-size: 2em; }
+
+.reveal svg.diagram { width: 100%; height: auto; max-height: 520px; }
+.reveal svg.diagram text { font-family: var(--font); fill: var(--fg); }
+.reveal svg.diagram .muted { fill: var(--muted); }
+.reveal svg.diagram .mono { font-family: var(--mono); }
+
+.reveal .qr {
+  width: 220px; height: 220px;
+  border: 2px dashed var(--muted);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted); font-size: 0.5em; border-radius: 8px;
+}
+
+.reveal .slide-number { background: transparent; color: var(--muted); font-family: var(--mono); }
+.reveal .progress { color: var(--accent); }
+
+/* Code blocks: left-aligned, readable from the back of the room */
+.reveal pre { font-size: 0.62em; text-align: left; }
+.reveal pre code { text-align: left; }
+.reveal pre table { font-size: 1em; margin: 0; }
+.reveal pre table td { border: none; padding: 0 0.6em 0 0; }
+.reveal .hljs-ln-numbers { color: var(--muted); }
+.reveal .controls { color: var(--accent); }
+.reveal .slide-number a { color: var(--muted); text-decoration: none; }
+
+/* Lists stay left-aligned even on centred slides */
+.reveal ul, .reveal ol { display: inline-block; text-align: left; }
+.reveal .cols ul, .reveal .card ul { display: block; }
+.reveal img.qr-img { width: 230px; height: 230px; margin: 0; image-rendering: pixelated; border-radius: 8px; }
+
+/* Opening joke: syllabus vs. the single networking slide */
+.reveal .syllabus-cols { grid-template-columns: 1.05fr 1fr; align-items: center; }
+.reveal .syllabus table { font-size: 0.62em; margin: 0; width: 100%; }
+.reveal .syllabus td:first-child { color: var(--muted); white-space: nowrap; }
+.reveal .syllabus .net-row td { color: var(--accent-2); font-weight: 700; border-bottom: none; }
+.reveal .ohp {
+  background: #fbfaf5; color: #1a1a1a;
+  border-radius: 6px; padding: 0.7em 0.9em;
+  transform: rotate(-1.5deg);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.55);
+  text-align: left;
+}
+.reveal .ohp .ohp-title { font-weight: 700; font-size: 1.1em; border-bottom: 3px solid #1a1a1a; margin-bottom: 0.3em; }
+.reveal .ohp pre { margin: 0.3em 0; font-size: 0.56em; }
+.reveal .ohp pre code { background: transparent; color: #1a1a1a; border: none; padding: 0.3em 0; max-height: none; }
+.reveal .ohp .ohp-foot { font-size: 0.5em; color: #555; font-style: italic; }
+.reveal .punchline { font-size: 0.95em; margin-top: 1.1em; }
